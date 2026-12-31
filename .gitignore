@@ -43,3 +43,13 @@ env/
 
 # Power BI temporary files
 *.pbitmp
+
+# Local data backups
+data/processed_backup/
+
+# Power BI temporary and recovery files
+*.pbix.tmp
+*.pbix.bak
+
+# Local logs
+*.log
